@@ -363,6 +363,10 @@ Feature: Contact page
 
 This project only accepts changes through a pull request against the `2.0.x` branch. Open an issue first.
 
+## Sponsor
+
+Webship-js, its step packs, Webship Workspace and its plugins are free and open source. If they help your team, please [sponsor Webship](https://webship.co/sponsor). Sponsorship keeps them working with every new release of the platforms they test.
+
 ## License
 
 MIT. See [LICENSE](LICENSE).
