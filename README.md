@@ -2,6 +2,10 @@
 
 # hubspot-cms-steps
 
+<!-- links:start -->
+**Links:** [npm](https://www.npmjs.com/package/@webship-js/hubspot-cms-steps) · [GitHub](https://github.com/webship/hubspot-cms-steps) · [Issues](https://github.com/webship/hubspot-cms-steps/issues) · [Releases](https://github.com/webship/hubspot-cms-steps/releases) · [Docs](https://webship.co/docs/webship-js/2.0.x/hubspot-cms-step-definitions) · [Webship-js](https://webship.co/docs/webship-js/2.0.x)
+<!-- links:end -->
+
 A [webship-js](https://webship.co/docs/webship-js/2.0.x) (Playwright + Cucumber-js) step pack for
 websites built on HubSpot CMS. It tests what a HubSpot site renders: the cookie consent banner, forms
 (including validation errors and the thank-you message), menus and CTAs, blog listings and posts,
@@ -169,6 +173,12 @@ module.exports = {
 ```
 
 `hubspot.steps.js` is the entry point; it loads the other step files.
+
+## Users and roles
+
+None: the sites this covers have no sign-in, so no account is needed.
+
+Roles as HubSpot CMS documents them: https://knowledge.hubspot.com/user-management/hubspot-user-permissions-guide
 
 ## Test users
 
